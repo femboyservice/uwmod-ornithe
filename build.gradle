@@ -1,7 +1,15 @@
 plugins {
+	id 'java'
+	id 'net.fabricmc.fabric-loom-remap' version '1.20.2'
+	id 'ploceus' version '1.20.1'
 	id 'maven-publish'
-	id 'fabric-loom' version '1.18-SNAPSHOT'
-	id 'ploceus' version '1.18-SNAPSHOT'
+}
+
+loom {
+}
+
+ploceus {
+	setIntermediaryGeneration(2)
 }
 
 base {
@@ -22,12 +30,11 @@ dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-	exceptions ploceus.raven(project.raven_build)
-	signatures ploceus.sparrow(project.sparrow_build)
-	nests ploceus.nests(project.nests_build)
 	mappings ploceus.featherMappings(project.feather_build)
 
 	ploceus.dependOsl(project.osl_version)
+
+	implementation files('libs/Xaeros_Minimap_21.10.41_Forge_1.8.9.jar')
 }
 
 processResources {
