@@ -93,6 +93,7 @@ public class Player {
 		messagesWithCoords.put("urne est pleine", true); // pleine
 		messagesWithCoords.put("avez déjà voté blanc dans cette urne", true); // vote mm urne
 		messagesWithCoords.put("Votre vote est déjà comptabilisé", true); // vote urne diff
+		messagesWithCoords.put("Votre Honneur vous empêche d'exprimer", true); // vote qd honneur trop bas
 
 		messagesWithCoords.put("Vous vous recueillez auprès de votre", false); // sanctuaire
 	}

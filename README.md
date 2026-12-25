@@ -28,7 +28,8 @@ Quand je serais un joueur DSv3/DSv4/Nakime Party/Chainsaw-Man...<br>
 ---
 oui j'ai récemment découvert les indices et je kiffe
 [^1]: Vote contre un joueur, Vote blanc, Tentative de vote quand la maison est pleine,
-    Tentative de vote quand vous avez déjà voté, Tentative de vote quand il n'y a pas les votes
+    Tentative de vote quand vous avez déjà voté, Tentative de vote quand il n'y a pas les votes,
+    Tentative de vote quand votre honneur est trop bas
 [^2]: Techniquement, c'est 10mn après le lancement du vote n°3 ^^
 [^3]: Le compte à rebours ne se lance pas si vous avez déjà un rôle *(meetup-ers de con... **(ou que y'a un bug :P)**)*
 [^4]: Le title ne s'envoie qu'une fois !!! *(assez logique en vrai)*
