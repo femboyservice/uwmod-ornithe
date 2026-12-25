@@ -87,14 +87,14 @@ public class Player {
 	private static final HashMap<String, Boolean> messagesWithCoords = new HashMap<>();
 	static {
 		// message, isVote
-		messagesWithCoords.put("Votre vote blanc ", true);
-		messagesWithCoords.put("Vous portez votre vote ", true);
-		messagesWithCoords.put("urnes ne sont pas ouvertes", true);
-		messagesWithCoords.put("urne est pleine", true);
-		messagesWithCoords.put("avez déjà voté blanc dans cette urne", true);
-		messagesWithCoords.put("Votre vote est déjà comptabilisé", true);
+		messagesWithCoords.put("Votre vote blanc ", true); // blanc
+		messagesWithCoords.put("Vous portez votre vote ", true); // joueur
+		messagesWithCoords.put("urnes ne sont pas ouvertes", true); // pas vote
+		messagesWithCoords.put("urne est pleine", true); // pleine
+		messagesWithCoords.put("avez déjà voté blanc dans cette urne", true); // vote mm urne
+		messagesWithCoords.put("Votre vote est déjà comptabilisé", true); // vote urne diff
 
-		messagesWithCoords.put("Vous vous recueillez auprès de votre", false);
+		messagesWithCoords.put("Vous vous recueillez auprès de votre", false); // sanctuaire
 	}
 
 	public static HashMap<String, Boolean> getMessagesWithCoords() {return messagesWithCoords;}
